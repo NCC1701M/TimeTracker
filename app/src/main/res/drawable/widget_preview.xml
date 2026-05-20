@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+
+    <!-- Background Card -->
+    <path
+        android:fillColor="#FDF7F7"
+        android:pathData="M10,10h180v130h-180z" />
+    <path
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="1"
+        android:pathData="M10,10h180v130h-180z" />
+
+    <!-- Brand Header (Red line at top) -->
+    <path
+        android:fillColor="#B60000"
+        android:pathData="M10,10h180v4h-180z" />
+
+    <!-- Mock Countdown Numbers (approximate shapes for preview) -->
+    <!-- "133" -->
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M30,40h4v40h-4z M45,40h15v4h-15v14h15v4h-15v14h15v4h-15z M70,40h15v4h-15v14h15v4h-15v14h15v4h-15z" />
+
+    <!-- "Tage" label -->
+    <path
+        android:fillColor="#49454F"
+        android:pathData="M35,90h20v2h-20z" />
+
+    <!-- "15" -->
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M100,40h4v40h-4z M115,40h15v4h-15v14h15v4h-15v14h15v4h-15z" />
+
+    <!-- "Stunden" label -->
+    <path
+        android:fillColor="#49454F"
+        android:pathData="M110,90h20v2h-20z" />
+
+    <!-- Mock Label Text -->
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M60,115h80v4h-80z" />
+
+    <!-- Tiny Hourglass silhouette in preview -->
+    <path
+        android:fillColor="#B60000"
+        android:pathData="M170,110h10v2h-10z M170,130h10v2h-10z M172,112h6c0,4 -3,6 -3,8s3,4 3,8h-6c0,-4 3,-6 3,-8s-3,-4 -3,-8z" />
+
+</vector>

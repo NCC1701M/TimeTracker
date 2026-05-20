@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A clean, professional, and very round hourglass silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M 34,28
+            h 40
+            c 2,0 2,2 2,2
+            v 2
+            c 0,2 -2,2 -2,2
+            H 34
+            c -2,0 -2,-2 -2,-2
+            v -2
+            c 0,-2 2,-2 2,-2
+            z
+            M 34,74
+            h 40
+            c 2,0 2,2 2,2
+            v 2
+            c 0,2 -2,2 -2,2
+            H 34
+            c -2,0 -2,-2 -2,-2
+            v -2
+            c 0,-2 2,-2 2,-2
+            z
+            M 38,34
+            h 32
+            c 0,0 -2,12 -12,18
+            c -2,1 -4,1 -4,2
+            s 2,1 4,2
+            c 10,6 12,18 12,18
+            H 38
+            c 0,0 2,-12 12,-18
+            c 2,-1 4,-1 4,-2
+            s -2,-1 -4,-2
+            c -10,-6 -12,-18 -12,-18
+            z" />
+</vector>
